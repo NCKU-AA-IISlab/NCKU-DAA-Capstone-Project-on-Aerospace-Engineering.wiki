@@ -29,5 +29,5 @@ After restart your terminal:
 
 ## Then it should work :)
 
-file:///home/leo/Pictures/Capstone%20Project%20on%20Aerospace%20Engineering/1001-1.png
+![](file:///home/leo/Pictures/Capstone%20Project%20on%20Aerospace%20Engineering/1001-1.png)
 ---------------------------------------------------------------------
