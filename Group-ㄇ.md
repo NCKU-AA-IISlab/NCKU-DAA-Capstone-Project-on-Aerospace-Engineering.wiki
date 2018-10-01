@@ -7,7 +7,9 @@ Group ㄇ's report.
 Process of Installation
 
 `git clone https://github.com/ArduPilot/ardupilot`
+
 `cd ardupilot`
+
 `git submodule update --init --recursive`
 
 `Tools/scripts/install-prereqs-ubuntu.sh -y`
