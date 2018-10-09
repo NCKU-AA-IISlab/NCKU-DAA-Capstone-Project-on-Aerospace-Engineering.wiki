@@ -6,7 +6,7 @@ Group ㄇ's report.
 
 Process of installation
 
-`sudo apt install git
+`sudo apt install git`
 
 `git clone https://github.com/ArduPilot/ardupilot`
 
