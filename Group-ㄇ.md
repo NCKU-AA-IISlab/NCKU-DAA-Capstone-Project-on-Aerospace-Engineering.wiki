@@ -4,7 +4,9 @@ Group ㄇ's report.
 
 20181001
 
-Process of Installation
+Process of installation
+
+`sudo apt install git
 
 `git clone https://github.com/ArduPilot/ardupilot`
 
