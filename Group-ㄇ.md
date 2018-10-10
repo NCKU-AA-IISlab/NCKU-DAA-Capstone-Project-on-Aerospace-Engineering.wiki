@@ -18,8 +18,8 @@ Code of installation
 
 `. ~/.profile`
 
-# Remember to logout and login here to make it permanent
-# (logout means close your terminal)
+### Remember to logout and login here to make it permanent
+### (logout means close your terminal)
 
 After restart your terminal:
  
@@ -27,11 +27,11 @@ After restart your terminal:
 
 `sim_vehicle.py -w`
 
-# Press Ctrl + C here to kill the sim_vehicle.py
+### Press Ctrl + C here to kill the sim_vehicle.py
 
 `sim_vehicle.py --console --map`
 
-# Then it should work :)
+### Then it should work :)
 ---------------------------------------------------------------------
 ## 20181010 Using Gazebo Simulator with SITL
 
