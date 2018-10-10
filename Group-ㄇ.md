@@ -2,7 +2,7 @@ Group ㄇ's report.
 
 ----------------------------------------------------------------
 
-## 20181001 Installation of SITL Ardupilot
+# 20181001 Installation of SITL Ardupilot
 
 Code of installation
 
@@ -33,21 +33,21 @@ After restart your terminal:
 
 ### Then it should work :)
 ---------------------------------------------------------------------
-## 20181010 Using Gazebo Simulator with SITL
+# 20181010 Using Gazebo Simulator with SITL
 
-#The target this week is to use SITL and gazebo together and make a simulation flight of the drone.
+### The target this week is to use SITL and gazebo together and make a simulation flight of the drone.
 
-# Follow the steps in this website
+### Follow the steps in this website
 [Using Gazebo Simulator with SITL](http://ardupilot.org/dev/docs/using-gazebo-simulator-with-sitl.html)
 
 It tells you how to install gazebo, after that 
 
-# Follow the steps in the website below and do the "Usage" part
+### Follow the steps in the website below and do the "Usage" part
 [Ardupilot Gazebo Plugin & Models] (https://github.com/swiftgust/ardupilot_gazebo)
 
 when you finish, do the "COPTER (3DR IRIS)" in the "Help" part.
 
-#It needs 2 terminals to open SITL and Gazebo, respectively 
+### It needs 2 terminals to open SITL and Gazebo, respectively 
 
 If it works, good :)
 But,There would be some unknown problems on setting the path of gazebo world
@@ -76,9 +76,9 @@ Then,  you can type "help" in the terminal that opens SITL to see instructions a
 `arm throttle`
 `takeoff 10` or any altitude desired 
 
-# Go to Gazebo window and right-click on "iris_demo" and select "follow" to see your drone fly :)
+### Go to Gazebo window and right-click on "iris_demo" and select "follow" to see your drone fly :)
 
-# Go to SITL window and right-click on desired point on the map and select "fly to" to make it travel to that position.
+### Go to SITL window and right-click on desired point on the map and select "fly to" to make it travel to that position.
 
 after enjoying your flight, it's time to go home.
 
