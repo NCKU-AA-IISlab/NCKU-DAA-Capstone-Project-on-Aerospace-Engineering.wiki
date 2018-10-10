@@ -32,6 +32,7 @@ After restart your terminal:
 `sim_vehicle.py --console --map`
 
 ### Then it should work :)
+![Fig.1](https://i.imgur.com/ViGeTkg.png)
 ---------------------------------------------------------------------
 # 20181010 Using Gazebo Simulator with SITL
 
@@ -68,9 +69,9 @@ It means you export the path for the  terminal  manually.
 
 If you succeed, the screen will contain two windows
 1. Gazebo: 3D world with a drone at the runway.
-https://i.imgur.com/zpNke0c.png
+![Fig.1](https://i.imgur.com/zpNke0c.png)
 2. SITL: 2D map view with a drone at the airport(?).
-https://i.imgur.com/7yZPoiZ.png
+![Fig.2](https://i.imgur.com/7yZPoiZ.png)
 
 Then,  you can type "help" in the terminal that opens SITL to see instructions available. Or you can just follow the steps below:
 
