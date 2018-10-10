@@ -68,13 +68,15 @@ It means you export the path for the  terminal  manually.
 
 If you succeed, the screen will contain two windows
 1. Gazebo: 3D world with a drone at the runway.
+https://i.imgur.com/zpNke0c.png
 2. SITL: 2D map view with a drone at the airport(?).
+https://i.imgur.com/7yZPoiZ.png
 
 Then,  you can type "help" in the terminal that opens SITL to see instructions available. Or you can just follow the steps below:
 
 `mode GUIDED`
 `arm throttle`
-`takeoff 10` or any altitude desired 
+`takeoff 10` (or any altitude desired) 
 
 ### Go to Gazebo window and right-click on "iris_demo" and select "follow" to see your drone fly :)
 
@@ -83,4 +85,5 @@ Then,  you can type "help" in the terminal that opens SITL to see instructions a
 after enjoying your flight, it's time to go home.
 
 `rtl` return to launch.
----------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------
