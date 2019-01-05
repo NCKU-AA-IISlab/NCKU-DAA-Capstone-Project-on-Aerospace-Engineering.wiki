@@ -86,5 +86,5 @@ Then,  you can type "help" in the terminal that opens SITL to see instructions a
 after enjoying your flight, it's time to go home.
 
 `rtl` return to launch.
-#Plane Assembly
+# Plane Assembly
 ------------------------------------------------------------------------------------------
